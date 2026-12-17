@@ -1,1 +1,4 @@
-window.NEXORA_CONFIG={url:'',key:''}; // URL do projeto e chave publishable ou anon pública; nunca service_role.
+window.NEXORA_CONFIG = {
+    url: 'https://oazpjoafmrzghbdpxivk.supabase.co',
+    key: 'sb_publishable_yt-5OBjnOdfR8IAbsvr4Qw_rlwk7w-j'
+};
