@@ -1,7 +1,1 @@
-NEXORA MVP — configuração
-1. No Supabase, Settings > API Keys: copie a URL do projeto e a chave publishable (ou anon pública). Nunca use service_role ou secret.
-2. Preencha config.js, mantendo as aspas.
-3. Publique os arquivos na raiz do GitHub Pages, com HTTPS. Os scripts CDN precisam de internet.
-4. Abra index.html, entre com a conta de criador já confirmada, crie um espaço independente se necessário e uma atividade. Publique e clique Apresentar.
-5. No celular, abra o link/QR da sala. Entre antes de iniciar. Teste resposta, fechamento, próxima e encerramento.
-Limitações: uma atividade por sessão, polling 2,5 s, sem editor completo de rascunhos, sem personalização avançada, sem Realtime nativo. Falhas durante criação podem deixar rascunho. Não testado contra o Supabase real.
+Nexora V2.1.B — atualização frontend. Extraia e copie os seis arquivos HTML/JS/CSS para a raiz do repositório. NÃO substitua config.js. Backend V2.1.A necessário. Teste sessão nova com 60 segundos e sem limite, entrada tardia, gabarito único e Todas, ranking e reconexão na mesma aba. Personalização por templates; edição de identidade própria e histórico completo ainda pendentes. Não homologado em Supabase real.
