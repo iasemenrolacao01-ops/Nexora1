@@ -1,2 +1,4 @@
 Nexora V2.2
 Execute Nexora_V2.2.sql no Supabase antes de publicar. Copie os arquivos desta pasta para o repositório preservando config.js. Teste nova sessão com duas perguntas e três dispositivos. Contador representa entradas registradas, não presença online. Resultados intermediários ficam 12 segundos na tela do participante; o apresentador controla a próxima pergunta.
+
+V2.3.B: publicar todos os arquivos sem substituir config.js. Resultados > aplicar filtros > abrir relatório. PDF via impressão do navegador.
