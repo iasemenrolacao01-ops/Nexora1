@@ -1,4 +1,27 @@
-Nexora V2.2
-Execute Nexora_V2.2.sql no Supabase antes de publicar. Copie os arquivos desta pasta para o repositório preservando config.js. Teste nova sessão com duas perguntas e três dispositivos. Contador representa entradas registradas, não presença online. Resultados intermediários ficam 12 segundos na tela do participante; o apresentador controla a próxima pergunta.
+NEXORA V2.4.1 — Sala de espera e editor de atividades
 
-V2.3.B: publicar todos os arquivos sem substituir config.js. Resultados > aplicar filtros > abrir relatório. PDF via impressão do navegador.
+1. Supabase > SQL Editor: execute Nexora_V2.4.1.A.sql integralmente.
+   Resultado esperado:
+   nexora_rpc_editor_salvar       security_definer=true  anon=false authenticated=true
+   nexora_rpc_instrucoes_sala     security_definer=true  anon=true  authenticated=true
+2. Extraia os arquivos deste ZIP na raiz do repositório do Nexora, substituindo
+   os arquivos homônimos. Preserve config.js (não incluído neste pacote).
+3. Commit e Push; aguarde a publicação. Atualize a página com Ctrl+F5.
+
+Homologação recomendada:
+- Abra Atividades > Editar atividade. Confirme o carregamento de título, formato,
+  perguntas, gabarito, template e demais configurações. Edite, reordene e salve.
+- Teste manter, retirar e definir senha; a senha anterior não é exibida.
+- Tente editar com sessão ativa: salvamento deve ser bloqueado.
+- Crie uma sessão de cada formato e entre pelo link/PIN em outro dispositivo.
+  Confira contador, instruções automáticas e instruções adicionais.
+- Inicie a pergunta: as instruções devem desaparecer; responda e encerre.
+- Confirme que relatórios de sessões anteriores não foram alterados.
+- Revise banco de perguntas, importação, exportação e relatórios.
+
+O editor usa a mesma atividade e os snapshots históricos já armazenados
+nas sessões. Perguntas removidas ficam inativas; o limite existente de 200
+registros de pergunta por atividade inclui as inativas. Formato só muda se
+não houver perguntas cadastradas. O template em branco mantém o anterior
+durante a edição. Novas instruções valem apenas para sessões criadas depois
+do salvamento. SQL e frontend precisam ser homologados no projeto real.
